@@ -87,3 +87,9 @@ caveat (it uses the whole exposure series). Run:
 ```bash
 python scripts/snr_combine.py --root data/Extracted
 ```
+
+## Acknowledgments
+
+This project was developed with assistance from **Claude (Anthropic)** — used for
+code development. All scientific framing, data analysis, figure, method choices, validation and final
+results are the author's own.
