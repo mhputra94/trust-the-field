@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this starter and the original datasets/papers you use; see data/README.md."
+title: "Trust the field: trustworthy electron holography challenge starter"
+type: software
+authors:
+  - family-names: Kazimi
+    given-names: Bashir
+version: 0.1.0
+date-released: 2026-11-25
+license: MIT

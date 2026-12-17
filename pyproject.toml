@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "michack3-trustworthy-holography"
+version = "0.1.0"
+description = "Trustworthy electron holography: phase uncertainty and sequential acquisition replay"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.24,<3", "scipy>=1.10,<2", "matplotlib>=3.7,<4", "Pillow>=10,<13"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7,<10"]
+notebook = ["jupyterlab>=4,<5", "nbclient>=0.10,<1"]
+
+[project.scripts]
+holo-demo = "holo_challenge.demo:main"
+holo-download = "holo_challenge.download:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
